@@ -1,0 +1,3 @@
+
+
+In this lab I ran some ARP requests and I analyzed the responses. I first had to be in root, so to do this I typed Sudo Su to get root access. I then ran the command ARP -d, this command cleared all the cache in the ARP. I opened Wireshark and started to capture packets, I opened a terminal and pinged the default gateway. I stopped capturing the packets and analyzed the ARP broadcast, I found the gateway's MAC address, I found the ARP reply from the gateway back to my computer. I also found a message that was in the ARP request. I also pinged another classmates computer to try and analyze the ARP traffic between our two computers.
