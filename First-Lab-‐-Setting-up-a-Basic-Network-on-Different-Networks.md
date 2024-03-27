@@ -7,3 +7,5 @@ Now you have to go into each pc and set the default gateway to the same one on t
 Now once your in simulation mode you can click on the play button to show the packets being sent from the pc to the switch, then to the router, then to the other switch on the other network and lastly to the other computer.
 
 If the packet says it failed try it again until it works, you can also hit the delete button next to the failed attempts to clear out all the past failed attempts.
+
+DO NOT FORGET to configure the router with the default gateway and the subnet mask. For example for Gig0/0/0 set the ip address to 192.168.1.3 and for Gig0/0/1 set the ip address to 10.1.1.3 and the subnet mask. If you do not configure the router then the 2 networks will not be able to communicate with each other.
