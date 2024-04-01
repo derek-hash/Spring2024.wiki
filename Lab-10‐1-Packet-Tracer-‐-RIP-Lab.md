@@ -1,0 +1,3 @@
+RIP is one of the oldest distance-vector routing protocols. It uses the hop count as a routing metric, it avoids routing loops by using a limit on the number of hops permitted in a path from the source to the destination. The maximum number of hops allowed for RIP is 15, but a hop counter of 16 will be considered an infinite distance meaning its not reachable. Even though this limitation might be detrimental, RIP still works the best for basic routing communications between devices.
+
+In order to use RIP you would have to navigate over to a routers CLI. From there you can type enable and then router rip. After you do this go ahead and type version 2 and then specify the networks that are directly connected to that router. That's all you have to do, pretty easy!
