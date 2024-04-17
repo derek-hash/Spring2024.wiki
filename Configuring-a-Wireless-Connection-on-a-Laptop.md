@@ -6,6 +6,7 @@
 3. Enter the SSID of the wireless network.
 4. Choose the appropriate security type (WPA2-Personal) and enter the passphrase.
 5. Save the settings and connect to the wireless network.
+
 **Troubleshooting Steps:**
 If the wireless network is not being detected, you have to manually enter the SSID and the passphrase in order to get a connection.
 Make sure the laptop's wireless adapter is enabled so everything works properly.
