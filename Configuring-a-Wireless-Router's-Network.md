@@ -8,3 +8,5 @@
 5. Enable DHCP (Dynamic Host Configuration Protocol) to automatically assign IP addresses to devices on the network.
 6. Save the settings and apply the changes.
 **Troubleshooting Steps:**
+If your unable to access the router's configuration interface make sure you have correct IP addresses and check the networks connectivity.
+Make sure you have the SSID and the correct passphrase entered to avoid any connection issues for the wireless clients.
